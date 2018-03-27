@@ -1,0 +1,1 @@
+DefineIT is an android Knowledge Base application where you can add words and it's definitions based on different categories.
